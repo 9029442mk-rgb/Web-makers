@@ -29,10 +29,14 @@ This project demonstrates our understanding of front-end development, visual obs
 
 ## 🖥️ Project Preview
 
+Live Preview: [On Github Pages](https://9029442mk-rgb.github.io/Web-makers/)
+
+
 <p align="center">
   <img width="1500" height="800" alt="Screenshot (1)" src="https://github.com/user-attachments/assets/55c7ef1a-a6ac-48f4-9bf6-f79a1401fee1" />
 
 </p>
+
 
 <p align="center">
   <em>Travel Book — Website developed by Team WebMakers.</em>
